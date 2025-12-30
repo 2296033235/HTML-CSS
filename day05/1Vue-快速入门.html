@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <div id="app">
+
+    <h1>{{message1}}</h1>
+    <h1>{{count}}</h1>
+    <h1>{{message2}}</h1>
+  </div>
+  <script type="module">
+    import { createApp, ref } from 'https://unpkg.com/vue@3/dist/vue.esm-browser.js'
+    createApp({ 
+        data() {
+          return {
+            // 在模板中都能正常显示
+            message1: "Hello Vue",     // 直接值
+            count: 100,             // 直接值  
+            message2: ref("Hello Vue") // ref对象，但在模板中自动解包
+          }
+        }
+    }).mount('#app');
+  </script>
+</body>
+</html>

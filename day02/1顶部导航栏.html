@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZZY智能学习辅助系统</title>
+    <style>
+        /* 导航栏样式 */
+        .navbar {
+            width: 100%;
+            background-color: #808080; /* 灰色背景 */
+            padding: 15px 20px;
+            box-sizing: border-box; /* 确保padding不会增加总宽度 */
+        }
+        
+        /* 导航内容容器 */
+        .nav-container {
+            display: flex;
+            justify-content: space-between; /* 两端对齐 */
+            align-items: center; /* 垂直居中 */
+            max-width: 100%; /* 可选：限制最大宽度 */
+            
+        }
+        
+        /* 标题样式 */
+        .navbar-title {
+            color: white; /* 白色文字与灰色背景对比 */
+            margin: 0;
+            font-size: 2.2rem;
+            font-family: "楷体";
+        }
+        
+        /* 退出登录链接样式 */
+        .logout-link {
+            color: white;
+            text-decoration: none; /* 去除下划线 */
+            font-size: 1.0rem;
+        }
+        
+        .logout-link:hover {
+            text-decoration: underline; /* 悬停时下划线 */
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="navbar-title">ZZY智能学习辅助系统</h1>
+            <a href="#" class="logout-link">退出登录</a>
+        </div>
+    </nav>
+</body>
+</html>

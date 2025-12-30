@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    // 函数的定义和调用 - 具名函数
+    function add1(a,b){
+      return a+b;
+    }
+    let result1 = add1(1,2);
+    console.log(result1);
+
+    // 函数的定义和调用 - 匿名函数
+    // 1.函数表达式
+    let add2 = function(a,b){
+      return a+b;
+    }
+    let result2 = add2(10,20);
+    console.log(result2);
+    // 2.箭头函数
+    let add3 = (a,b) => {
+      return a+b;
+    }
+    let result3 = add3(100,200);
+    console.log(result3);
+  </script>
+</body>
+</html>

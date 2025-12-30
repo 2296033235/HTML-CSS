@@ -1,0 +1,25 @@
+
+
+https://unpkg.com/axios/dist/axios.min.js
+
+Ajax演示： 
+	GET请求:  https://mock.apifox.cn/m1/3083103-0-default/emps/list
+	
+	POST请求: https://mock.apifox.cn/m1/3083103-0-default/emps/update
+
+
+
+
+Ajax员工列表案例地址： 
+	
+	https://web-server.itheima.net/emps/list
+	
+	https://web-server.itheima.net/emps/list?name=xxx&gender=xxx&job=xxx
+	
+Ajax-案例 ： 
+	
+	省 : https://web-server.itheima.net/province
+	
+	市 : https://web-server.itheima.net/city?pid=xxx
+
+	区 : https://web-server.itheima.net/area?cid=xxx

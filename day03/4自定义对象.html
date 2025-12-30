@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    // let user = {
+    //   name: '张三',
+    //   age: 25,
+    //   sex: '男',
+    //   phone: '138****1234',
+    //   email: 'zhangsan@163.com',
+    //   sing: function(){
+    //     alert(user.name+'在唱最炫民族风');
+    //   }
+    // }
+
+    //简化后的函数
+    let user = {
+      name: '张三',
+      age: 25,
+      sex: '男',
+      phone: '138****1234',
+      email: 'zhangsan@163.com',
+      sing(){
+        alert(this.name+'在唱最炫民族风');
+      }
+    }
+    
+    // let user = {
+    //   name: '张三',
+    //   age: 25,
+    //   sex: '男',
+    //   phone: '138****1234',
+    //   email: 'zhangsan@163.com',
+    //   sing: ()=> {//在箭头函数中，this并不指向当前对象，指向的是对象的父级【不推荐使用】
+    //     alert(this.name+'在唱最炫民族风');
+    //   }
+    // }
+  </script>
+  
+</body>
+</html>

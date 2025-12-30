@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <!-- DOM操作 
+      核心思想：将网页中的所有元素当作对象来处理
+      操作步骤：
+      1.获取要操作的DOM对象
+      2.操作DOM对象的属性或方法（查文档或AI）
+
+
+    获取DOM对象
+    根据CSS选择器来获取DOM元素
+    document.querySelector('选择器')  获取第一个匹配的元素
+    document.querySelectorAll('选择器')  获取所有匹配的元素
+    注意：querySelectorAll返回的是一个节点集合，是一个伪数组（有长度，有索引的数组）
+-->
+    <h1 id="title1">111111111</h1>
+    <h2>222222222</h2>
+    <h3>333333333</h3>
+    <script>
+      //修改第一个h1标签中的文本内容
+      //1.获取DOM对象
+      let h1 = document.querySelector('#title1');
+      //2.调用DOM对象的属性或方法
+      h1.innerHTML = '修改后的文本内容';
+    </script>
+</body>
+</html>

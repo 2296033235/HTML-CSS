@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    //--JSON文本格式--
+    // 概念：JSON（JavaScript Object Notation）,JS对象标记法
+    // 由于其语法简单，结构层次鲜明，现多用于数据载体，在网络中进行数据传输
+    let person = {
+      name: '张三',
+      age: 25,
+      sex: '男',
+    }
+    // JSON文本格式 所有的key必须用双引号括起来
+    let personJSON = '{"name": "张三", "age": 25, "sex": "男"}'
+    // JSON对象的两个方法
+    // 1.JSON.stringify() - 将JS对象转为JSON文本
+    alert(JSON.stringify(person))
+    // 2.JSON.parse() - 将JSON文本转为JS对象
+    alert(JSON.parse(personJSON).name)
+  </script>
+</body>
+</html>
